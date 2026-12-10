@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""SlowDNS + V2Ray Pro Manager launcher — Script by Foridul."""
+import os
+import sys
+
+LIB_DIR = "/usr/local/lib/slowdns-v2ray"
+if os.path.isdir(LIB_DIR) and LIB_DIR not in sys.path:
+    sys.path.insert(0, LIB_DIR)
+
+from slowdns_menu.cli import cli
+
+if __name__ == "__main__":
+    cli()
